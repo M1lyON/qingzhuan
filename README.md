@@ -4,7 +4,15 @@
 
 Windows 中文视频转换工具，支持拖入多个 TS、MTS、MKV、MOV 等视频，输出 MP4、MKV 或 MOV。视频处理在本机完成。
 
-## 构建与运行
+## 下载 Windows 免安装版
+
+**[下载轻转 v1.0.0（Windows 64 位 ZIP）](https://github.com/M1lyON/qingzhuan/releases/download/v1.0.0/QingZhuan-Windows.zip)** · [所有版本](https://github.com/M1lyON/qingzhuan/releases)
+
+完整解压压缩包，打开文件夹，双击 **轻转.exe**。请保留同目录的 ffmpeg.exe。新版 Windows 通常已包含所需的 .NET Framework 4.8。
+
+在 Releases 页面请选择 **QingZhuan-Windows.zip**。GitHub 自动提供的 Source code 压缩包供开发者使用。
+
+## 从源码构建
 
 使用 64 位 Windows、.NET Framework 4.8 和 PowerShell。准备含 libx264 和 AAC 编码器的 [FFmpeg](https://ffmpeg.org/download.html) Windows 版本，已测试 7.1。在项目根目录运行以下命令，将路径替换为本机的 ffmpeg.exe 路径。
 
@@ -29,4 +37,4 @@ Windows 中文视频转换工具，支持拖入多个 TS、MTS、MKV、MOV 等�
 - Logo.cs 用于生成 Flow.ico 和 logo.png。构建软件时直接使用现有图标。
 - 使用说明.txt 随程序一起复制到 dist 目录。
 
-FFmpeg 独立分发，仓库中未附带其二进制文件。
+源码树不包含 FFmpeg。Windows 免安装包内含独立的 FFmpeg 7.1 essentials，详见包内使用说明和 FFmpeg 许可文件。
